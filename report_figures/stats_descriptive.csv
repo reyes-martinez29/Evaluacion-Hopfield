@@ -1,0 +1,13 @@
+modelo,resolucion,neuronas,exacto_0pct,exacto_10pct,exacto_20pct,hamming_mean_10pct,hamming_std_10pct,iteraciones_promedio,convergencia_pct
+Hopfield + Hebb,small,100,0.0000,0.0000,0.0000,0.9400,0.0000,2.65,1.0000
+Hopfield + Pseudoinv.,small,100,1.0000,0.4923,0.1673,0.9745,0.0047,3.12,1.0000
+Hebbiana + Hebb,small,100,0.0000,0.0000,0.0000,0.9209,0.0014,1.00,1.0000
+Hebbiana + Pseudoinv.,small,100,1.0000,0.0154,0.0000,0.9561,0.0042,1.00,1.0000
+Hopfield + Hebb,medium,400,0.0000,0.0000,0.0000,0.9850,0.0000,2.61,1.0000
+Hopfield + Pseudoinv.,medium,400,1.0000,0.5308,0.1538,0.9936,0.0016,3.04,1.0000
+Hebbiana + Hebb,medium,400,0.0000,0.0000,0.0000,0.9807,0.0003,1.00,1.0000
+Hebbiana + Pseudoinv.,medium,400,1.0000,0.0462,0.0000,0.9894,0.0013,1.00,1.0000
+Hopfield + Hebb,large,784,0.0000,0.0000,0.0000,0.9923,0.0000,2.67,1.0000
+Hopfield + Pseudoinv.,large,784,1.0000,0.4981,0.1288,0.9964,0.0007,3.08,1.0000
+Hebbiana + Hebb,large,784,0.0000,0.0000,0.0000,0.9901,0.0001,1.00,1.0000
+Hebbiana + Pseudoinv.,large,784,1.0000,0.0462,0.0000,0.9943,0.0008,1.00,1.0000
